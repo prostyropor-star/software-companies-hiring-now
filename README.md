@@ -127,6 +127,14 @@ Updated monthly. ⭐ Star the repo to get the next update.
 
 Found a company that shouldn't be here? Open an issue.
 
+## Get this data live via API (Apify)
+
+Need fresh data for your own keywords, locations or companies instead of the monthly snapshot? Run the scrapers yourself on Apify (pay per result, free trial credit):
+
+- [Career Site Jobs Scraper](https://apify.com/mistlike_potato/career-site-jobs-scraper): live job postings from 30,000+ company career sites (Greenhouse, Lever, Ashby, SmartRecruiters, Personio, Recruitee, Breezy and more), filter by keyword, location, remote, posted date. $3 per 1,000 jobs.
+- [Hiring Signals – Companies Hiring for Any Role](https://apify.com/mistlike_potato/hiring-signals-companies-hiring): one row per company hiring for the roles you sell into, for B2B lead generation.
+- [Company ATS Detector](https://apify.com/mistlike_potato/company-ats-detector): which hiring platform a company uses.
+
 ## Open datasets (free, Kaggle)
 - [Top hiring companies: US, UK, Germany (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/top-hiring-companies-us-uk-germany-dec-2026)
 - [Companies hiring software engineers (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-software-engineers-dec-2026)
